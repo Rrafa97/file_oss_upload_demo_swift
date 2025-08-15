@@ -6,14 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6B5F2ED92E4EEB3C00EA0DEB /* AlibabaCloudOSS in Frameworks */ = {isa = PBXBuildFile; productRef = 6B5F2ED82E4EEB3C00EA0DEB /* AlibabaCloudOSS */; };
+		6B5F2EDB2E4EEB3C00EA0DEB /* AlibabaCloudOSSExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 6B5F2EDA2E4EEB3C00EA0DEB /* AlibabaCloudOSSExtension */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6B0954132E338BA1002A7535 /* ChatPrototype.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChatPrototype.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6BA5DD962E39F3FC00FD16D1 /* Exceptions for "ChatPrototype" folder in "ChatPrototype" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6B0954122E338BA1002A7535 /* ChatPrototype */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6B0954152E338BA1002A7535 /* ChatPrototype */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6BA5DD962E39F3FC00FD16D1 /* Exceptions for "ChatPrototype" folder in "ChatPrototype" target */,
+			);
 			path = ChatPrototype;
+			sourceTree = "<group>";
+		};
+		6B47B7A72E41B109004E5150 /* SFTutorialsMaster */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SFTutorialsMaster;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +46,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6B5F2ED92E4EEB3C00EA0DEB /* AlibabaCloudOSS in Frameworks */,
+				6B5F2EDB2E4EEB3C00EA0DEB /* AlibabaCloudOSSExtension in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -34,6 +59,7 @@
 			children = (
 				6B0954152E338BA1002A7535 /* ChatPrototype */,
 				6B0954142E338BA1002A7535 /* Products */,
+				6B47B7A72E41B109004E5150 /* SFTutorialsMaster */,
 			);
 			sourceTree = "<group>";
 		};
@@ -62,9 +88,12 @@
 			);
 			fileSystemSynchronizedGroups = (
 				6B0954152E338BA1002A7535 /* ChatPrototype */,
+				6B47B7A72E41B109004E5150 /* SFTutorialsMaster */,
 			);
 			name = ChatPrototype;
 			packageProductDependencies = (
+				6B5F2ED82E4EEB3C00EA0DEB /* AlibabaCloudOSS */,
+				6B5F2EDA2E4EEB3C00EA0DEB /* AlibabaCloudOSSExtension */,
 			);
 			productName = ChatPrototype;
 			productReference = 6B0954132E338BA1002A7535 /* ChatPrototype.app */;
@@ -94,6 +123,9 @@
 			);
 			mainGroup = 6B09540A2E338BA1002A7535;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6B5F2ED72E4EEB3C00EA0DEB /* XCRemoteSwiftPackageReference "alibabacloud-oss-swift-sdk-v2" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6B0954142E338BA1002A7535 /* Products */;
 			projectDirPath = "";
@@ -258,7 +290,11 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChatPrototype/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = NSPhotoLibraryAddUsageDescription;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = NSPhotoLibraryUsageDescription;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -267,8 +303,11 @@
 				PRODUCT_BUNDLE_IDENTIFIER = rrafa.sophisesun.ChatPrototype;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -285,7 +324,11 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChatPrototype/Info.plist;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = NSPhotoLibraryAddUsageDescription;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = NSPhotoLibraryUsageDescription;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -294,8 +337,11 @@
 				PRODUCT_BUNDLE_IDENTIFIER = rrafa.sophisesun.ChatPrototype;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -321,6 +367,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6B5F2ED72E4EEB3C00EA0DEB /* XCRemoteSwiftPackageReference "alibabacloud-oss-swift-sdk-v2" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aliyun/alibabacloud-oss-swift-sdk-v2.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6B5F2ED82E4EEB3C00EA0DEB /* AlibabaCloudOSS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6B5F2ED72E4EEB3C00EA0DEB /* XCRemoteSwiftPackageReference "alibabacloud-oss-swift-sdk-v2" */;
+			productName = AlibabaCloudOSS;
+		};
+		6B5F2EDA2E4EEB3C00EA0DEB /* AlibabaCloudOSSExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6B5F2ED72E4EEB3C00EA0DEB /* XCRemoteSwiftPackageReference "alibabacloud-oss-swift-sdk-v2" */;
+			productName = AlibabaCloudOSSExtension;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 6B09540B2E338BA1002A7535 /* Project object */;
 }
